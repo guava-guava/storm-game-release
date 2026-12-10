@@ -1,0 +1,1 @@
+const a=[{id:"private-1",day:"2009-11-03"},{id:"private-2",day:"2009-11-10"},{id:"private-3",day:"2009-11-22"},{id:"private-4",day:"2009-11-29"},{id:"private-5",day:"2009-11-30"}];export{a as default};

@@ -1,0 +1,1 @@
+import{g as a,u as d}from"./encrypted-content-v55IFoQr.js";let n=-1;async function o(e){const t=await d("greta",e);return t&&(n=-1),t}const i=()=>a("greta"),g=()=>n,c=()=>{n=0},r=e=>{n>=0&&n<e-1&&n++};export{i as a,c as b,g,r as n,o as u};
