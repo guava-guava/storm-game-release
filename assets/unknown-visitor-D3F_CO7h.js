@@ -1,0 +1,1 @@
+import{e as t}from"./index-1Php4S4p.js";const s="你不应该听过那个名字。你是谁？",a="返回",e={message:s,back:a},o={render:()=>`<section class="adler-unknown ui-button-stack"><h1 tabindex="-1">${t(e.message)}</h1><a class="pixel-button" data-button-style="button-1" href="#/adler-blog">${t(e.back)}</a></section>`};export{o as default};

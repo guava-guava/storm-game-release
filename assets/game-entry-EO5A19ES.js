@@ -1,4 +1,4 @@
-import{e as t,c as a,a as c}from"./index-Cu2M5WD7.js";const h="e3258a34514b7d09da9f53689ab5b866c4277b4ec62cdabab68494af60063855",b={entryWalkieTalkieHash:h},g=""+new URL("storm-title-1xApngZL.png",import.meta.url).href,m="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAJUlEQVQYlWNgoAo4d/b0f2wYruD/z8//sWEUU/BKoiuijsNhAACn1UNXyzSE8AAAAABJRU5ErkJggg==",$={render:()=>`<section class="entry-page">
+import{e as t,c as a,a as c}from"./index-1Php4S4p.js";const h="e3258a34514b7d09da9f53689ab5b866c4277b4ec62cdabab68494af60063855",b={entryWalkieTalkieHash:h},g=""+new URL("storm-title-1xApngZL.png",import.meta.url).href,m="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAJUlEQVQYlWNgoAo4d/b0f2wYruD/z8//sWEUU/BKoiuijsNhAACn1UNXyzSE8AAAAABJRU5ErkJggg==",$={render:()=>`<section class="entry-page">
     <div class="entry-hero" aria-label="${t(a.title)}">
       <img class="entry-visual" src="${g}" width="780" height="1180" alt="${t(a.imageAlt)}" fetchpriority="high">
       <a class="pixel-button entry-start" data-button-style="button-3" href="#/dialogues">${t(a.start)}</a>
