@@ -1,1 +1,0 @@
-const e="talk-2",n=3,t=[{speaker:"格蕾塔",content:"喂？有人吗？"},{speaker:"格蕾塔",content:"我找到了这个对讲机的入口。对面有人吗？"},{speaker:"格蕾塔",content:"直觉告诉我这个对讲机和我生病的弟弟有关系。"},{speaker:"格蕾塔",content:"我的弟弟阿德勒觉得世界末日要到了。他从医院跑出去了，我找不到他。"},{speaker:"格蕾塔",content:"……好吧，我猜没人能够回答我。"}],s={id:e,recordingId:3,messages:t};export{s as default,e as id,t as messages,n as recordingId};
