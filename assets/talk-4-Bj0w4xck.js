@@ -1,0 +1,1 @@
+const e="talk-4",n=4,t=[{speaker:"哑谜",content:"我听见从这个对讲机传出一些信号，但是我不确定……"},{speaker:"哑谜",content:"那是她的声音吗？格蕾塔，你为什么会在对讲机的另一边？"},{speaker:"哑谜",content:"我尝试重新连接那个频道，可是再也没有声音传来。"},{speaker:"哑谜",content:"……平行世界？同位体？真是笑话。那根本就不是格蕾塔。"},{speaker:"哑谜",content:"但如果她的声音能再次响起就好了。"}],s={id:e,recordingId:4,messages:t};export{s as default,e as id,t as messages,n as recordingId};

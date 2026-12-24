@@ -1,1 +1,0 @@
-const e="talk-5",n=5,t=[{speaker:"Greta",content:"【占位对白】这是第四段频道录音测试。"},{speaker:"Adler",content:"【占位对白】收到，声音清楚。"},{speaker:"Greta",content:"【占位对白】这里的文字将在正式剧情确定后替换。"},{speaker:"Adler",content:"【占位对白】请继续检查录音的分页与播放。"},{speaker:"Greta",content:"【占位对白】测试结束。"}],r={id:e,recordingId:5,messages:t};export{r as default,e as id,t as messages,n as recordingId};
