@@ -1,4 +1,4 @@
-import{e as a,a as _}from"./index-57lF0CJD.js";const L="乌尔里希的时间表",C=[["07:00–12:00","工作"],["12:00–13:00","午餐"],["13:00–19:00","工作"],["19:00–20:00","晚餐"],["20:00–次日","休息"]],w={title:L,rows:C},R=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 21" id="Interface-Essential-Clock--Streamline-Pixel" height="21" width="21">
+import{e as a,a as _}from"./index-DLFEiM-k.js";const L="乌尔里希的时间表",C=[["07:00–12:00","工作"],["12:00–13:00","午餐"],["13:00–19:00","工作"],["19:00–20:00","晚餐"],["20:00–次日","休息"]],w={title:L,rows:C},R=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 21" id="Interface-Essential-Clock--Streamline-Pixel" height="21" width="21">
   <desc>
     Interface Essential Clock Streamline Icon: https://streamlinehq.com
   </desc>
